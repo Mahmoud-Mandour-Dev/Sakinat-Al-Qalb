@@ -1,20 +1,37 @@
 {
-  "shareUrl": "https://www.mediafire.com/file/0nf7s2rwiw06ekj/Sakinat-Al-Qalb-1.4.apk/file",
+  "shareUrl": "https://www.mediafire.com/file/xxv0mmvld11zjdp/Sakinat-Al-Qalb-1.5.apk/file",
   "update": {
     "enabled": true,
     "force": false,
-    "versionCode": 42,
-    "versionName": "1.4",
-    "title": "تحديث جديد لسكينة القلب 1.4",
-    "notes": "تحسينات وتصليحات بسيطة عشان التطبيق يشتغل أحسن.",
+    "versionCode": 43,
+    "versionName": "1.5",
+    "title": "تحديث جديد لسكينة القلب 1.5",
+    "notes": "صلّحنا مشكلة التحديث من جوه التطبيق، وبقى الإشعار فيه «تحديث الآن» و«لاحقاً».",
     "features": [
-      "تحسين سرعة التطبيق",
-      "تصليحات بسيطة"
+      "التحديث من جوه التطبيق بقى شغّال على كل الموبايلات",
+      "إشعار التحديث فيه «تحديث الآن» و«لاحقاً»"
     ],
-    "url": "https://www.mediafire.com/file/0nf7s2rwiw06ekj/Sakinat-Al-Qalb-1.4.apk/file",
-    "apk": "https://github.com/Mahmoud-Mandour-Dev/Sakinat-Al-Qalb/releases/download/v1.4/Sakinat-Al-Qalb-1.4.apk",
+    "url": "https://www.mediafire.com/file/xxv0mmvld11zjdp/Sakinat-Al-Qalb-1.5.apk/file",
+    "apk": "https://github.com/Mahmoud-Mandour-Dev/Sakinat-Al-Qalb/releases/download/v1.5/Sakinat-Al-Qalb-1.5.apk",
     "sha256": "e83b1ef24c112c0ceda912c4f7beaf9789e8dfbac2e7f8a17fa982aa5af681fd",
     "history": [
+      {
+        "enabled": true,
+        "force": false,
+        "versionCode": 42,
+        "versionName": "1.4",
+        "title": "تحديث جديد لسكينة القلب 1.4",
+        "notes": "تحسينات وتصليحات بسيطة عشان التطبيق يشتغل أحسن.",
+        "features": [
+          "تحسين سرعة التطبيق",
+          "تصليحات بسيطة"
+        ],
+        "url": "https://www.mediafire.com/file/0nf7s2rwiw06ekj/Sakinat-Al-Qalb-1.4.apk/file",
+        "apk": "https://github.com/Mahmoud-Mandour-Dev/Sakinat-Al-Qalb/releases/download/v1.4/Sakinat-Al-Qalb-1.4.apk",
+        "sha256": "e83b1ef24c112c0ceda912c4f7beaf9789e8dfbac2e7f8a17fa982aa5af681fd",
+        "publishedAt": "2026-12-11T11:11:55.416Z",
+        "releaseDate": "2026-12-11"
+      },
       {
         "enabled": true,
         "force": false,
@@ -90,7 +107,7 @@
         "publishedAt": "2026-12-11T00:43:16.830Z"
       }
     ],
-    "publishedAt": "2026-12-11T11:11:55.416Z",
+    "publishedAt": "2026-12-11T12:12:21.659Z",
     "releaseDate": "2026-12-11"
   }
 }
