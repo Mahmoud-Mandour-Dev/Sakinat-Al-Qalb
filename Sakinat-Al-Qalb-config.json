@@ -1,10 +1,10 @@
 {
-  "shareUrl": "https://www.mediafire.com/file/be0alulupu3fc8e/Sakinat-Al-Qalb-1.2.apk/file",
+  "shareUrl": "https://www.mediafire.com/file/q8v87f1gz67bah4/Sakinat-Al-Qalb-1.3.apk/file",
   "update": {
     "enabled": true,
     "force": false,
-    "versionCode": 40,
-    "versionName": "1.2",
+    "versionCode": 41,
+    "versionName": "1.3",
     "title": "تحديث جديد لسكينة القلب",
     "notes": "نسخة جديدة من سكينة القلب فيها تحسينات وإضافات جديدة، ونظام يبلّغك بأي تحديث جاي أول بأول.",
     "features": [
@@ -17,8 +17,31 @@
       "تخصيص التزامات اليوم في محاريب المواظبة",
       "تحسين مشغّل الأناشيد"
     ],
-    "url": "https://www.mediafire.com/file/be0alulupu3fc8e/Sakinat-Al-Qalb-1.2.apk/file",
+    "url": "https://www.mediafire.com/file/q8v87f1gz67bah4/Sakinat-Al-Qalb-1.3.apk/file",
+    "apk": "https://github.com/Mahmoud-Mandour-Dev/Sakinat-Al-Qalb/releases/download/V1.3/Sakinat-Al-Qalb-1.3.apk",
+    "sha256": "b8d7a0ddbbc2ae94aab4c65087099079a662fa12707ffc2751d4f9906ce200f8",
     "history": [
+      {
+        "enabled": true,
+        "force": false,
+        "versionCode": 40,
+        "versionName": "1.2",
+        "title": "تحديث جديد لسكينة القلب",
+        "notes": "نسخة جديدة من سكينة القلب فيها تحسينات وإضافات جديدة، ونظام يبلّغك بأي تحديث جاي أول بأول.",
+        "features": [
+          "علامة فوق في الرئيسية بتقولك لو فيه تحديث جديد",
+          "التحقق من وجود تحديث من الضبط وصفحة المزيد",
+          "كروت تهنئة جديدة برسومات لرمضان والعيد والجمعة",
+          "مشاركة الأحاديث في برواز",
+          "أذكار الصباح والمساء بالصوت من غير إنترنت",
+          "تحديد موقعك بسرعة أكبر",
+          "تخصيص التزامات اليوم في محاريب المواظبة",
+          "تحسين مشغّل الأناشيد"
+        ],
+        "url": "https://www.mediafire.com/file/be0alulupu3fc8e/Sakinat-Al-Qalb-1.2.apk/file",
+        "publishedAt": "2026-12-11T01:53:36.910Z",
+        "releaseDate": "2026-12-11"
+      },
       {
         "enabled": true,
         "force": false,
@@ -50,7 +73,7 @@
         "publishedAt": "2026-12-11T00:43:16.830Z"
       }
     ],
-    "publishedAt": "2026-12-11T01:53:36.910Z",
+    "publishedAt": "2026-12-11T09:53:02.533Z",
     "releaseDate": "2026-12-11"
   }
 }
