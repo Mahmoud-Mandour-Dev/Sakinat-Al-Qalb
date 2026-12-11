@@ -1,26 +1,43 @@
 {
-  "shareUrl": "https://www.mediafire.com/file/q8v87f1gz67bah4/Sakinat-Al-Qalb-1.3.apk/file",
+  "shareUrl": "https://www.mediafire.com/file/0nf7s2rwiw06ekj/Sakinat-Al-Qalb-1.4.apk/file",
   "update": {
     "enabled": true,
     "force": false,
-    "versionCode": 41,
-    "versionName": "1.3",
-    "title": "تحديث جديد لسكينة القلب",
-    "notes": "نسخة جديدة من سكينة القلب فيها تحسينات وإضافات جديدة، ونظام يبلّغك بأي تحديث جاي أول بأول.",
+    "versionCode": 42,
+    "versionName": "1.4",
+    "title": "تحديث جديد لسكينة القلب 1.4",
+    "notes": "تحسينات وتصليحات بسيطة عشان التطبيق يشتغل أحسن.",
     "features": [
-      "علامة فوق في الرئيسية بتقولك لو فيه تحديث جديد",
-      "التحقق من وجود تحديث من الضبط وصفحة المزيد",
-      "كروت تهنئة جديدة برسومات لرمضان والعيد والجمعة",
-      "مشاركة الأحاديث في برواز",
-      "أذكار الصباح والمساء بالصوت من غير إنترنت",
-      "تحديد موقعك بسرعة أكبر",
-      "تخصيص التزامات اليوم في محاريب المواظبة",
-      "تحسين مشغّل الأناشيد"
+      "تحسين سرعة التطبيق",
+      "تصليحات بسيطة"
     ],
-    "url": "https://www.mediafire.com/file/q8v87f1gz67bah4/Sakinat-Al-Qalb-1.3.apk/file",
-    "apk": "https://github.com/Mahmoud-Mandour-Dev/Sakinat-Al-Qalb/releases/download/V1.3/Sakinat-Al-Qalb-1.3.apk",
-    "sha256": "b8d7a0ddbbc2ae94aab4c65087099079a662fa12707ffc2751d4f9906ce200f8",
+    "url": "https://www.mediafire.com/file/0nf7s2rwiw06ekj/Sakinat-Al-Qalb-1.4.apk/file",
+    "apk": "https://github.com/Mahmoud-Mandour-Dev/Sakinat-Al-Qalb/releases/download/v1.4/Sakinat-Al-Qalb-1.4.apk",
+    "sha256": "e83b1ef24c112c0ceda912c4f7beaf9789e8dfbac2e7f8a17fa982aa5af681fd",
     "history": [
+      {
+        "enabled": true,
+        "force": false,
+        "versionCode": 41,
+        "versionName": "1.3",
+        "title": "تحديث جديد لسكينة القلب",
+        "notes": "نسخة جديدة من سكينة القلب فيها تحسينات وإضافات جديدة، ونظام يبلّغك بأي تحديث جاي أول بأول.",
+        "features": [
+          "علامة فوق في الرئيسية بتقولك لو فيه تحديث جديد",
+          "التحقق من وجود تحديث من الضبط وصفحة المزيد",
+          "كروت تهنئة جديدة برسومات لرمضان والعيد والجمعة",
+          "مشاركة الأحاديث في برواز",
+          "أذكار الصباح والمساء بالصوت من غير إنترنت",
+          "تحديد موقعك بسرعة أكبر",
+          "تخصيص التزامات اليوم في محاريب المواظبة",
+          "تحسين مشغّل الأناشيد"
+        ],
+        "url": "https://www.mediafire.com/file/q8v87f1gz67bah4/Sakinat-Al-Qalb-1.3.apk/file",
+        "apk": "https://github.com/Mahmoud-Mandour-Dev/Sakinat-Al-Qalb/releases/download/V1.3/Sakinat-Al-Qalb-1.3.apk",
+        "sha256": "b8d7a0ddbbc2ae94aab4c65087099079a662fa12707ffc2751d4f9906ce200f8",
+        "publishedAt": "2026-12-11T09:55:00.777Z",
+        "releaseDate": "2026-12-11"
+      },
       {
         "enabled": true,
         "force": false,
@@ -73,7 +90,7 @@
         "publishedAt": "2026-12-11T00:43:16.830Z"
       }
     ],
-    "publishedAt": "2026-12-11T09:55:00.777Z",
+    "publishedAt": "2026-12-11T11:11:55.416Z",
     "releaseDate": "2026-12-11"
   }
 }
