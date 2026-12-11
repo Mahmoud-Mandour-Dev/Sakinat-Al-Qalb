@@ -3,18 +3,35 @@
   "update": {
     "enabled": true,
     "force": false,
-    "versionCode": 43,
-    "versionName": "1.5",
-    "title": "تحديث جديد لسكينة القلب 1.5",
-    "notes": "صلّحنا مشكلة التحديث من جوه التطبيق، وبقى الإشعار فيه «تحديث الآن» و«لاحقاً».",
+    "versionCode": 44,
+    "versionName": "1.6",
+    "title": "تحديث جديد لسكينة القلب 1.6",
+    "notes": "تحسينات وتصليحات بسيطة عشان التطبيق يشتغل أحسن.",
     "features": [
-      "التحديث من جوه التطبيق بقى شغّال على كل الموبايلات",
-      "إشعار التحديث فيه «تحديث الآن» و«لاحقاً»"
+      "تحسين سرعة التطبيق",
+      "تصليحات بسيطة"
     ],
     "url": "https://www.mediafire.com/file/dt0ffprsltt598z/Sakinat-Al-Qalb-1.6.apk/file",
-    "apk": "https://github.com/Mahmoud-Mandour-Dev/Sakinat-Al-Qalb/releases/download/v1.6/Sakinat-Al-Qalb-1.5.apk",
+    "apk": "https://github.com/Mahmoud-Mandour-Dev/Sakinat-Al-Qalb/releases/download/v1.6/Sakinat-Al-Qalb-1.6.apk",
     "sha256": "7e7e358224a57396a6ddf55daa01397302d2f32cff64e328df609d76b6271811",
     "history": [
+      {
+        "enabled": true,
+        "force": false,
+        "versionCode": 43,
+        "versionName": "1.5",
+        "title": "تحديث جديد لسكينة القلب 1.5",
+        "notes": "صلّحنا مشكلة التحديث من جوه التطبيق، وبقى الإشعار فيه «تحديث الآن» و«لاحقاً».",
+        "features": [
+          "التحديث من جوه التطبيق بقى شغّال على كل الموبايلات",
+          "إشعار التحديث فيه «تحديث الآن» و«لاحقاً»"
+        ],
+        "url": "https://www.mediafire.com/file/dt0ffprsltt598z/Sakinat-Al-Qalb-1.6.apk/file",
+        "apk": "https://github.com/Mahmoud-Mandour-Dev/Sakinat-Al-Qalb/releases/download/v1.6/Sakinat-Al-Qalb-1.5.apk",
+        "sha256": "7e7e358224a57396a6ddf55daa01397302d2f32cff64e328df609d76b6271811",
+        "publishedAt": "2026-12-11T12:29:17.359Z",
+        "releaseDate": "2026-12-11"
+      },
       {
         "enabled": true,
         "force": false,
@@ -124,7 +141,7 @@
         "publishedAt": "2026-12-11T00:43:16.830Z"
       }
     ],
-    "publishedAt": "2026-12-11T12:29:17.359Z",
+    "publishedAt": "2026-12-11T12:32:46.877Z",
     "releaseDate": "2026-12-11"
   }
 }
